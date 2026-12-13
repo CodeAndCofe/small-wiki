@@ -2,6 +2,7 @@
     import { ref } from 'vue';
     const   characters = ["Midoriya", "All Might", "All for one"];
     const  pos  = ref(0);
+    
     const changePose = (index : number, e : any) =>
     {
         pos.value = index;
@@ -29,20 +30,5 @@
 
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&display=swap');
 
-body
-{
-    font-family:  "Noto Sans Arabic", sans-serif;
-}
-
-.cursor-pointer {
-  cursor: pointer;
-}
-
-.selected
-{
-    transition: background-color 0.8s ease;
-    background-color: yellow;   
-}
 </style>

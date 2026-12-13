@@ -1,25 +1,6 @@
-<script setup>
-    import { ref, watch } from 'vue';
-    const prop = defineProps({
-        index : {
-            type : Number
-        }
-    });
-    console.log(prop.index)
-    const  type = ref(prop.index);
-    watch(prop, (newValue, oldvalue)=>
-    {
-        console.log("watch triggered : ", newValue.index);
-        type.value = newValue.index;
-    })
-
-</script>
-
-
-
 <template>
 
-<div class="sm:container pt-5">
+    <div class="sm:container pt-5">
     <img src="/hero.png" alt="Izuku Midoriya Deku" class="w-50 float-end user-select-none">
 
     <p>
@@ -75,5 +56,4 @@
         the possibility of a better world.
     </p>
 </div>
-
 </template>
